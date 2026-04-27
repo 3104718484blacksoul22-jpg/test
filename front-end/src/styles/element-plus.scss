@@ -1,0 +1,93 @@
+/* Element Plus 样式覆盖 */
+
+/* 主题色 */
+:root {
+  --el-color-primary: #409eff;
+  --el-color-success: #67c23a;
+  --el-color-warning: #e6a23c;
+  --el-color-danger: #f56c6c;
+  --el-color-info: #909399;
+}
+
+/* 按钮样式 */
+.el-button--primary {
+  --el-button-bg-color: var(--el-color-primary);
+  --el-button-border-color: var(--el-color-primary);
+  --el-button-hover-bg-color: #66b1ff;
+  --el-button-hover-border-color: #66b1ff;
+  --el-button-active-bg-color: #3a8ee6;
+  --el-button-active-border-color: #3a8ee6;
+}
+
+/* 卡片样式 */
+.el-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* 表格样式 */
+.el-table {
+  --el-table-header-bg-color: #f5f7fa;
+  --el-table-header-text-color: #333;
+  --el-table-row-hover-bg-color: #f5f7fa;
+}
+
+/* 输入框样式 */
+.el-input__wrapper {
+  --el-input-bg-color: #fff;
+  --el-input-border-color: #dcdfe6;
+  --el-input-hover-border-color: #c0c4cc;
+  --el-input-focus-border-color: var(--el-color-primary);
+}
+
+/* 菜单样式 */
+.el-menu {
+  --el-menu-bg-color: #304156;
+  --el-menu-text-color: #bfcbd9;
+  --el-menu-active-color: #409eff;
+  --el-menu-hover-bg-color: #1f2d3d;
+  --el-menu-border-color: #1f2d3d;
+}
+
+/* 标签页样式 */
+.el-tabs {
+  --el-tabs-header-border-color: #e4e7ed;
+  --el-tabs-active-color: var(--el-color-primary);
+}
+
+/* 对话框样式 */
+.el-dialog {
+  --el-dialog-border-radius: 8px;
+}
+
+/* 进度条样式 */
+.el-progress {
+  --el-progress-bg-color: #f3f4f6;
+  --el-progress-fill-color: var(--el-color-primary);
+}
+
+/* 滑块样式 */
+.el-slider {
+  --el-slider-runway-background: #e4e7ed;
+  --el-slider-fill-background: var(--el-color-primary);
+  --el-slider-button-border-color: var(--el-color-primary);
+}
+
+/* 加载样式 */
+.el-loading {
+  --el-loading-background: rgba(255, 255, 255, 0.9);
+}
+
+/* 消息提示样式 */
+.el-message {
+  --el-message-bg-color: #f0f9eb;
+  --el-message-border-color: #e1f3d8;
+  --el-message-text-color: #67c23a;
+}
+
+/* 通知样式 */
+.el-notification {
+  --el-notification-bg-color: #fff;
+  --el-notification-border-color: #ebeef5;
+  --el-notification-text-color: #303133;
+}
